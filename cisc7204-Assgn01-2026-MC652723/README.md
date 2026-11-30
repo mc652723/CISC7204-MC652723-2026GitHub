@@ -2,6 +2,7 @@
 
 - **Student:** XIE AN
 - **Student ID:** MC652723
+- **Pair work with:** XI YUHANG (MC652645)
 - **Course:** CISC7204 Data Science and Data Visualization
 
 This folder contains the complete Assignment 01 artifacts: six module lab folders with
